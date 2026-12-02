@@ -31,9 +31,11 @@ use the integrated `/docs/` preview to check links to the playground.
 `bun run site:build` builds the complete static website into `out/site/`, including
 the local REPL bundle and documentation.
 
-To publish playground updates, merge them to `main`, then run the
-[savannah.dev deployment workflow](https://github.com/savannahostrowski/savannah.dev/actions/workflows/fastapicloud-deploy.yml)
-on its `main` branch. It builds the playground directly from this repository.
+Each push to `main` triggers the
+[savannah.dev deployment workflow](https://github.com/savannahostrowski/savannah.dev/actions/workflows/fastapicloud-deploy.yml),
+which builds and publishes the playground and docs. The trigger uses the
+`SAVANNAH_DEV_TOKEN` Actions secret, a fine-grained token with Actions write
+access to `savannahostrowski/savannah.dev`.
 
 ## Getting started
 

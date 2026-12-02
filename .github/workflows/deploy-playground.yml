@@ -1,0 +1,17 @@
+name: Deploy playground
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  deploy:
+    if: github.repository == 'savannahostrowski/pyrepl-web'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the savannah.dev deployment
+        env:
+          GH_TOKEN: ${{ secrets.SAVANNAH_DEV_TOKEN }}
+        run: gh workflow run fastapicloud-deploy.yml --repo savannahostrowski/savannah.dev --ref main
