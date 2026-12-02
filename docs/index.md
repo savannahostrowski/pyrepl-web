@@ -20,7 +20,7 @@ Type an expression and press **Enter**:
 sum(n ** 2 for n in range(10))
 ```
 
-The result is `285`. You can try this in the [playground](/#demo).
+The result is `285`. You can try this in the [playground](../#demo).
 
 ## A complete example
 

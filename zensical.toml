@@ -1,7 +1,7 @@
 [project]
 site_name = "pyrepl-web"
 site_description = "Add a Python REPL to your website."
-site_url = "https://playground.fastapicloud.dev/docs/"
+site_url = "https://savannah.dev/pyrepl-playground/docs/"
 site_author = "Savannah Ostrowski"
 repo_url = "https://github.com/savannahostrowski/pyrepl-web"
 repo_name = "pyrepl-web"
@@ -15,7 +15,7 @@ nav = [
   { "Packages" = "packages.md" },
   { "Startup scripts" = "startup-scripts.md" },
   { "Keyboard shortcuts" = "keyboard-shortcuts.md" },
-  { "Playground" = "/#demo" },
+  { "Playground" = "../#demo" },
 ]
 
 [project.theme]
@@ -31,4 +31,4 @@ primary = "custom"
 accent = "custom"
 
 [project.extra]
-homepage = "/"
+homepage = "../"

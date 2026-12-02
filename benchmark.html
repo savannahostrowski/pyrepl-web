@@ -288,13 +288,13 @@
 
     document.getElementById('test-before').addEventListener('click', async (e) => {
       e.target.disabled = true;
-      await testVersion('before', '/dist/pyrepl-before.js');
+      await testVersion('before', '../dist/pyrepl-before.js');
       e.target.disabled = false;
     });
 
     document.getElementById('test-after').addEventListener('click', async (e) => {
       e.target.disabled = true;
-      await testVersion('after', '/dist/pyrepl.js');
+      await testVersion('after', '../dist/pyrepl.js');
       e.target.disabled = false;
     });
   </script>
